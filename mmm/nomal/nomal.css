@@ -409,10 +409,14 @@ header h1 {
     }
 
     .page-links {
-        top: 17px;
-        left: 50%;
+        position: relative;
+        top: auto;
+        left: auto;
         gap: 0.35rem;
-        transform: translateX(-50%);
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0.5rem 0.25rem;
+        transform: none;
     }
 
     .page-links a {
